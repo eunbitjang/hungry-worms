@@ -29,5 +29,5 @@ The signature, most inspirational story. Tell it visually as a full circle:
 - Treat logos as trust signals: a logo strip near the hero ("Trusted by") + larger logos in the partners/case-study section. Confirm logo-usage permission with the team before launch.
 
 ## Suggested home-page placement
-- Hero → live impact numbers → **partner logo strip ("Trusted by NZ's leading organisations")** → "Our simple-as solution (Collect · Recycle · Report)" → **Willowbank closed-loop case study (flagship, visual)** → Sudima impact + testimonial → "From waste to resource" (Uncle Bob's pathway) → free-trial / contact CTA.
+- Hero → live impact numbers → **partner logo strip ("Trusted by NZ's leading organisations")** → "Our simple-as solution (Collect · Recycle · Report)" → **Willowbank closed-loop case study (flagship, visual)** → Sudima impact + testimonial → "From waste to resource" (Uncle Bob's pathway) → one-month trial / contact CTA.
 - Each major section ends with a relevant CTA (see PROJECT_SPEC → CTAs).

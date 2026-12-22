@@ -87,7 +87,7 @@
       "kind": "button",
       "refersTo": "button-primary",
       "description": "The conversion pill. Kiln Orange, full radius, arrow slides out on hover.",
-      "html": "<a class=\"ds-btn-primary\" href=\"#\">Start a Free Trial <svg class=\"ds-btn-primary__icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a>",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Start a One-Month Trial <svg class=\"ds-btn-primary__icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a>",
       "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; background: var(--color-cta, #E07A2F); color: #fff; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-decoration: none; padding: 14px 28px; border-radius: 9999px; box-shadow: 0 1px 2px rgba(43,42,38,0.10), 0 4px 10px rgba(43,42,38,0.12); transition: background 0.3s, gap 0.3s, transform 0.3s; } .ds-btn-primary__icon { width: 16px; height: 16px; } .ds-btn-primary:hover { background: var(--color-cta-dark, #C5661A); gap: 12px; transform: translateY(-1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--color-green-primary, #1F8A4C); outline-offset: 3px; }"
     },
     {
