@@ -293,7 +293,7 @@ export default function ServicesPage() {
               href="/contact"
               className="group inline-flex items-center gap-2 rounded-full bg-cta px-8 py-3.5 text-sm font-bold text-white shadow-[var(--shadow-cta)] hover:bg-cta-dark transition-all hover:gap-3"
             >
-              Join the circle — start free
+              Join the circle — start a trial
               <Icon name="arrow-right" className="size-4" />
             </Link>
           </Reveal>
