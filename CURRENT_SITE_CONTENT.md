@@ -44,7 +44,7 @@
   4. **Professional recycling** (industrial composting + compost worms; max landfill diversion + emission reduction)
   5. **Impact reporting** (monthly + annual reports: weight diverted, CO₂e avoided, progress vs sustainability KPIs)
 - **Tailored to your business** — plans customised to operations + sustainability goals (frequency, reporting formats, staff education).
-- **Free trial** — no-obligation free trial; "**99% of businesses who trial our service choose to continue as long-term partners**."
+- **Trial** — the old site offered a free trial and quoted a 99% continuation rate. **Both retired 2026-08-11, do not republish.** The trial is one month, charged at the normal rate, with no long-term commitment and no exit fee (see PRODUCT.md → Evidence on Hand).
 - Additional services: On-site Food Waste Recycling Implementation (install composter on site); Composter Machine Leasing (with maintenance + training); Supply of All-Natural Fertiliser (made from recycled food waste).
 - Contact CTA on page: info@hungryworms.nz / Tel +64 20 4184 1840.
 

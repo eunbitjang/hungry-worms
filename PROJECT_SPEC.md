@@ -10,7 +10,7 @@ green-waste recycling) plus a **client login portal** with per-client impact das
 
 - This is an **upgrade, not a copy** of hungryworms.nz. Keep the substance of the current content but
   rewrite it to be **noticeably more compelling to prospective commercial clients** (ESG managers, GMs,
-  ops/sustainability leads). Primary objective: make prospects **want to start a free trial / contact us**.
+  ops/sustainability leads). Primary objective: make prospects **want to start a one-month trial / contact us**.
 - Tone: warm, credible, locally-proud, business-practical (effortless, measurable, proven, closed-loop).
 - B2B service is the hero of the site. Uncle Bob's (consumer garden products) stays a **separate** site
   (unclebobs.co.nz) — we link OUT to it, we do not rebuild its shop.
@@ -46,27 +46,27 @@ Next.js (Vercel/Netlify)
 
 ## 5. Home page (most important — conversion-focused)
 Suggested section order (Claude Code may refine for impact):
-1. **Hero:** strong value headline + subhead + primary CTA ("Start a free trial") + secondary ("See how it works"). Include the **3 live numbers** (Waste diverted, GHG avoided, Cars off road) with count-up animation. Slogan "Be part of the solution, not the pollution."
+1. **Hero:** strong value headline + subhead + primary CTA ("Start a One-Month Trial") + secondary ("See how it works"). Include the **3 live numbers** (Waste diverted, GHG avoided, Cars off road) with count-up animation. Slogan "Be part of the solution, not the pollution."
 2. **Trusted-by logo strip:** prominent partner logos (Sudima, Mitre 10, Ryman Healthcare, Willowbank, Ballantynes, …). Clients are well-known — use this as a top trust signal.
 3. **Our simple-as solution:** Collect → Recycle → Report (3 steps, icons).
 4. **Flagship case study — Willowbank closed-loop** (full-circle visual; see CASE_STUDIES.md). Make it inspirational.
 5. **Proven impact — Sudima** (fleet-offset stat + Rajas Patil testimonial).
-6. **Why businesses choose us:** effortless, measurable (ESG reports), local/closed-loop, **free trial (99% continue)**.
+6. **Why businesses choose us:** effortless, measurable (ESG reports), local/closed-loop, **one-month trial** (charged at the normal rate, no long-term commitment, no exit fee; never call it free, see PRODUCT.md).
 7. **From waste to resource → Uncle Bob's:** short section showing the products their waste becomes, with a clear **path to the shop (unclebobs.co.nz)** — sells composting worms + organic fertilisers.
-8. **Final CTA band:** "Ready to start your sustainability journey?" → free trial / contact.
+8. **Final CTA band:** "Ready to start your sustainability journey?" → one-month trial / contact.
 - Live numbers must reconcile with the sheet; if the sync/data is unavailable, fall back to last-cached values (never show broken/zero).
 
 ## 6. Other pages (upgrade existing content from CURRENT_SITE_CONTENT.md)
-- **Services / Waste Collection:** the 5-step how-it-works, tailored plans, **free trial**, additional services (on-site composter, machine leasing, fertiliser supply). Strong CTAs. This is the main sales page.
+- **Services / Waste Collection:** the 5-step how-it-works, tailored plans, **one-month trial**, additional services (on-site composter, machine leasing, fertiliser supply). Strong CTAs. This is the main sales page.
 - **Our Process:** food→worms→plant food full-circle + the sustainability facts (4% of GHG; 2.5 kg CO₂/kg; methane 25× CO₂) with sources.
 - **About:** mission/vision/approach + **Meet the team** (Mark Groufsky & Juline Grassam — Co-Founders; David Lim — Business Development; Ian Lamb — Head of Regenerative Farming; Mido Jang — Strategic Communications; Tim Lamb — Digital Marketing).
 - **Contact:** form (name/email/phone/message) → emails the team (Resend) + success state; phone/email; map optional.
 - **Legal:** Shipping & Returns, Privacy Policy, FAQ (carry over / refresh).
 
 ## 7. CTAs (place throughout)
-- Primary repeated CTA: **"Start a free trial"** / **"Book a free consultation"** → contact form or Calendly-style.
+- Primary repeated CTA: **"Start a One-Month Trial"** / **"Book a free consultation"** → contact form or Calendly-style.
 - Secondary: "See how it works", "Get your impact report", "Talk to us".
-- Header: persistent "Free trial" / "Contact" button. Footer: contact + social + Uncle Bob's shop.
+- Header: persistent "Start a Trial" / "Contact" button. Footer: contact + social + Uncle Bob's shop.
 - Uncle Bob's shop link in main nav AND in the "waste to resource" section AND footer.
 
 ## 8. Client portal
